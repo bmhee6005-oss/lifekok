@@ -74,10 +74,10 @@ function run(){
     return;
   }
   var pb = Math.min(Math.max(Math.floor(taxable/1000)*1000, 410000), 6590000);
-  var pen = f10(pb*0.0475);
-  var health = Math.min(Math.max(f10(taxable*0.03595), 10080), 4591740);
-  var care = f10(health*0.9448/7.19);
-  var emp = f10(taxable*0.009);
+  var pen = f10(pb*0.05);
+  var health = Math.min(Math.max(f10(taxable*0.03595), 10080), 4715790);
+  var care = f10(health*0.9994/7.19);
+  var emp = f10(taxable*0.01);
   var itax = incomeTax(taxable, fam, kids);
   var ltax = f10(itax/10);
   var deduct = pen+health+care+emp+itax+ltax;
